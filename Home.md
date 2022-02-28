@@ -1,4 +1,4 @@
-Welcome to the Intelligent-Lightning-System-Project wiki!
+# Welcome to the Intelligent-Lightning-System-Project wiki!
 
 1. Title of Selected Project - Intelligent lighting system
 
