@@ -1,4 +1,4 @@
-# Welcome to the Intelligent Lightning System Project!
+# Welcome to the Intelligent Lighting System Project!
 
 1. Title of Selected Project - Intelligent lighting system
 
