@@ -1,6 +1,6 @@
 **Intelligent Lighting System Project**
 
-* [Home Page](xxxxxxxxxxxxxxxx)
+* [Home Page](https://github.com/Abisade/Intelligent-Lightning-System-Project/wiki)
 
 **Project Methodology and Flowchart**
 
