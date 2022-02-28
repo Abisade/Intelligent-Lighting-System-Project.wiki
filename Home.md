@@ -7,19 +7,23 @@ Intelligent lighting system
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 ### Required Sensors
-|   Sn   |   Name of Sensor   |   Quantity
-|   ---   |   ---   |   ---   |
-|   1   |   LDR Sensor   |   1   |
-|   2   |   LED Sensor   |   1   |
-|   3   |   Relay Sensor   |   1   |
-|   4   |   RTC Sensor   |   1   |
-|   5   |   Push Button   |   1   |
-|   6   |   PIR Sensor   |   1   |
+| Sn | Name of Sensor | Quantity
+| --- | --- | --- |
+| 1 | LDR Sensor | 1 |
+| 2 | LED Sensor | 1 |
+| 3 | Relay Sensor | 1 |
+| 4 | RTC Sensor | 1 |
+| 5 | Push Button | 1 |
+| 6 | PIR Sensor | 1 |
 
 ### Team Members
 - Abisade Folarin
-  - [123](www.linkedin.com/in/abisade-folarin)
+  - [*Bisade's LinkedIn*](www.linkedin.com/in/abisade-folarin)
 - Ahsan Ullah Jawad 
+  - [*Jawad's LinkedIn*](xxxxxxxxxxxx)
 - Muhammad Fuad Shofly
+  - [*Shofly's LinkedIn*](xxxxxxxxxxxx)
 - Pritam Kumar Patel
+  - [*Pritam's LinkedIn*](xxxxxxxxxxxx)
 - Saeid Panahi
+  - [*Saeid's LinkedIn*](xxxxxxxxxxxx)
