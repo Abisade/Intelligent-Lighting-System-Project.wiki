@@ -1,10 +1,12 @@
 # Welcome to the Intelligent Lighting System Project!
 
-1. Title of Selected Project - Intelligent lighting system
+### Title of Selected Project 
+Intelligent lighting system
 
-2. Description of Project - XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+### Description of Project 
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-3. Required Sensors
+### Required Sensors
    a.	LDR Sensor
    b.	LED Sensor
    c.	Relay Sensor
@@ -12,7 +14,7 @@
    e.	Push Button
    f.   PIR Sensor
 
-4. Team Members
+### Team Members
    a.	Abisade Folarin
    b.	Ahsan Ullah Jawad 
    c.	Muhammad Fuad Shofly 
