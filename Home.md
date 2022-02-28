@@ -20,12 +20,11 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
    f.   PIR Sensor
 
 ### Team Members
-   a.	Abisade Folarin
+- Abisade Folarin
+- Ahsan Ullah Jawad 
 
-   b.	Ahsan Ullah Jawad 
-
-   c.	Muhammad Fuad Shofly
+- Muhammad Fuad Shofly
  
-   d.	Pritam Kumar Patel
+- Pritam Kumar Patel
 
-   e.	Saeid Panahi
+- Saeid Panahi
