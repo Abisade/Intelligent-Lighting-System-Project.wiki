@@ -1,7 +1,7 @@
 # Welcome to the Intelligent Lighting System Project!
 
-### Title of Selected Project 
-Intelligent lighting system
+### Title of Project 
+Hybrid Intelligent lighting system (HILS)
 
 ### Description of Project 
 In recent years, there has been an increasing amount of literature on the subject of Intelligent Lighting Systems (ILSs). By and large, ILS is one of the most advanced lighting and energy management systems in today’s era. The important point to be noted is that although researchers and engineers (especially companies) have stated their opinions/concerns about the overall performance of ILSs, some deficiencies may still exist propelling us to the fact that the field demands more attentiveness in general. 
