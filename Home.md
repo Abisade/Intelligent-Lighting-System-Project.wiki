@@ -24,7 +24,7 @@ Eventually, the scrutiny of HILS will be conducted and conclusions drawn from th
 
 ### Team Members
 - Abisade Folarin
-  - [*Meet Bisade*](https://github.com/Abisade/Intelligent-Lighting-System-Project/blob/main/Abisade%20Folarin/profile.md)
+  - [*Meet Bisade*](https://github.com/Abisade/Intelligent-Lighting-System-Project/blob/main/Abisade%20Folarin/Bisade's%20profile.md)
 - Ahsan Ullah Jawad 
   - [*Meet Jawad*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Ahsan%20Ullah%20Jawad)
 - Muhammad Fuad Shofly
