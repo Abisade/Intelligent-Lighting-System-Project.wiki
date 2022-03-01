@@ -24,12 +24,12 @@ Eventually, the scrutiny of HILS will be conducted and conclusions drawn from th
 
 ### Team Members
 - Abisade Folarin
-  - [*About Bisade*](https://github.com/Abisade/Intelligent-Lighting-System-Project/blob/main/Abisade%20Folarin/profile.md)
+  - [*Meet Bisade*](https://github.com/Abisade/Intelligent-Lighting-System-Project/blob/main/Abisade%20Folarin/profile.md)
 - Ahsan Ullah Jawad 
-  - [*Jawad's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Ahsan%20Ullah%20Jawad)
+  - [*Meet Jawad*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Ahsan%20Ullah%20Jawad)
 - Muhammad Fuad Shofly
-  - [*Shofly's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Muhammad%20Fuad%20Shofly)
+  - [*Meet Shofly*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Muhammad%20Fuad%20Shofly)
 - Pritam Kumar Patel
-  - [*Pritam's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Pritam%20Kumar%20Patel)
+  - [*Meet Pritam*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Pritam%20Kumar%20Patel)
 - Saeid Panahi
-  - [*Saeid's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Saeid%20Panahi)
+  - [*Meet Saeid*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Saeid%20Panahi)
