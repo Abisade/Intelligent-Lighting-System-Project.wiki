@@ -30,6 +30,6 @@ Eventually, the scrutiny of HILS will be conducted and conclusions drawn from th
 - Muhammad Fuad Shofly
   - [*Shofly's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Muhammad%20Fuad%20Shofly)
 - Pritam Kumar Patel
-  - [*Pritam's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/blob/main/Pritam%20Kumar%20Patel/PritamPatelCV.pdf)
+  - [*Pritam's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Pritam%20Kumar%20Patel)
 - Saeid Panahi
   - [*Saeid's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Saeid%20Panahi)
