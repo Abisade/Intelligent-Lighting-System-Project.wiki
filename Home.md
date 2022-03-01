@@ -7,7 +7,7 @@ Intelligent lighting system
 (*insert great text......*)
 
 ### Required Sensors
-| Sn | Name of Sensor | Quantity
+| Sn | Name of Sensors/Actuators | Quantity
 | --- | --- | --- |
 | 1 | LDR | 1 |
 | 2 | LED | 1 |
