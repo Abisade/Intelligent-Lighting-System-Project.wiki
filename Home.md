@@ -9,12 +9,12 @@ Intelligent lighting system
 ### Required Sensors
 | Sn | Name of Sensor | Quantity
 | --- | --- | --- |
-| 1 | LDR Sensor | 1 |
-| 2 | LED Sensor | 1 |
-| 3 | Relay Sensor | 1 |
-| 4 | RTC Sensor | 1 |
+| 1 | LDR | 1 |
+| 2 | LED | 1 |
+| 3 | Relay | 1 |
+| 4 | RTC | 1 |
 | 5 | Push Button | 1 |
-| 6 | PIR Sensor | 1 |
+| 6 | PIR | 1 |
 
 ### Team Members
 - Abisade Folarin
