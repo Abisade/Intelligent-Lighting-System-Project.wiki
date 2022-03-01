@@ -4,7 +4,7 @@
 Intelligent lighting system
 
 ### Description of Project 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+(*insert great text......*)
 
 ### Required Sensors
 | Sn | Name of Sensor | Quantity
