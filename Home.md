@@ -18,7 +18,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 ### Team Members
 - Abisade Folarin
-  - [*Bisade's LinkedIn*](www.linkedin.com/in/abisade-folarin)
+  - [*Bisade's LinkedIn*](xxxxxxxxxxxx)
 - Ahsan Ullah Jawad 
   - [*Jawad's LinkedIn*](xxxxxxxxxxxx)
 - Muhammad Fuad Shofly
