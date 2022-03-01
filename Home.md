@@ -4,7 +4,13 @@
 Intelligent lighting system
 
 ### Description of Project 
-(*insert great text......*)
+In recent years, there has been an increasing amount of literature on the subject of Intelligent Lighting Systems (ILSs). By and large, ILS is one of the most advanced lighting and energy management systems in today’s era. The important point to be noted is that although researchers and engineers (especially companies) have stated their opinions/concerns about the overall performance of ILSs, some deficiencies may still exist propelling us to the fact that the field demands more attentiveness in general. 
+
+Contemplating the paramount significance of ILSs (specifically in the marine industry), this project seeks to introduce a novel Hybrid Intelligent Lighting System (HILS) by utilizing the Arduino open-source electronics platform. Code implementation will be performed using Arduino programming language and processing will be executed by IDE software. At this initial stage, 6 sensors and/or actuators including LDR, LED, relay, RTC, push-button and PIR are required. The main parameters considered through the system are time duration (i.e. day or night), light intensity and concentrated heat temperature of humans. 
+
+Indeed, supplementary modifications – with regard to the usage of extra sensors– will be incorporated accordingly. Not only can the HILS contribute to the development of the field, but also it may have positive impacts with respect to the optimization process of energy consumption. 
+
+Eventually, the scrutiny of HILS will be conducted and conclusions drawn from the current work will be explained. Also, prospects of future plans will be reported.
 
 ### Required Sensors
 | Sn | Name of Sensors/Actuators | Quantity
