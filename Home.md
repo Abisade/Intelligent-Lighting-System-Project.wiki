@@ -18,12 +18,12 @@ Intelligent lighting system
 
 ### Team Members
 - Abisade Folarin
-  - [*Bisade's Github*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Abisade%20Folarin)
+  - [*Bisade's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Abisade%20Folarin)
 - Ahsan Ullah Jawad 
-  - [*Jawad's LinkedIn*](xxxxxxxxxxxx)
+  - [*Jawad's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Ahsan%20Ullah%20Jawad)
 - Muhammad Fuad Shofly
-  - [*Shofly's LinkedIn*](xxxxxxxxxxxx)
+  - [*Shofly's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Muhammad%20Fuad%20Shofly)
 - Pritam Kumar Patel
-  - [*Pritam's LinkedIn*](xxxxxxxxxxxx)
+  - [*Pritam's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Pritam%20Kumar%20Patel)
 - Saeid Panahi
-  - [*Saeid's LinkedIn*](xxxxxxxxxxxx)
+  - [*Saeid's project folder*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Saeid%20Panahi)
