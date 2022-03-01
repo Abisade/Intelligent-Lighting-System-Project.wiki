@@ -28,7 +28,7 @@ Eventually, the scrutiny of HILS will be conducted and conclusions drawn from th
 - Ahsan Ullah Jawad 
   - [*Meet Jawad*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Ahsan%20Ullah%20Jawad)
 - Muhammad Fuad Shofly
-  - [*Meet Shofly*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Muhammad%20Fuad%20Shofly)
+  - [*Meet Shofly*](https://github.com/Abisade/Intelligent-Lighting-System-Project/blob/main/Muhammad%20Fuad%20Shofly/profile.md)
 - Pritam Kumar Patel
   - [*Meet Pritam*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Pritam%20Kumar%20Patel)
 - Saeid Panahi
