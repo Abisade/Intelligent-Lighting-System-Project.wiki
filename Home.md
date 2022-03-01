@@ -18,7 +18,7 @@ Intelligent lighting system
 
 ### Team Members
 - Abisade Folarin
-  - [*Bisade's LinkedIn*](xxxxxxxxxxxx)
+  - [*Bisade's Github*](https://github.com/Abisade/Intelligent-Lightning-System-Project/tree/main/Abisade%20Folarin)
 - Ahsan Ullah Jawad 
   - [*Jawad's LinkedIn*](xxxxxxxxxxxx)
 - Muhammad Fuad Shofly
