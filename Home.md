@@ -13,14 +13,14 @@ Indeed, supplementary modifications –with regard to the usage of extra sensors
 Eventually, the scrutiny of HILS will be conducted and conclusions drawn from the current work will be explained. Also, prospects of future plans will be reported.
 
 ### Required Sensors
-| Sn | Name of Sensors/Actuators | Quantity
-| --- | --- | --- |
-| 1 | LDR | 1 |
-| 2 | LED | 1 |
-| 3 | Relay | 1 |
-| 4 | RTC | 1 |
-| 5 | Push Button | 1 |
-| 6 | PIR | 1 |
+| Sn | Name of Sensors/Actuators | Quantity | Function
+| --- | --- | --- | --- |
+| 1 | Push Button | 1 | xxxxxxxxxxxx |
+| 2 | RTC | 1 | xxxxxxxxxxxx |
+| 3 | LDR | 1 | xxxxxxxxxxxx |
+| 4 | PIR | 1 | xxxxxxxxxxxx |
+| 5 | Relay | 1 | xxxxxxxxxxxx |
+| 6 | LED | 1 | xxxxxxxxxxxx |
 
 ### Team Members
 - Abisade Folarin
