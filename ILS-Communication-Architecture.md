@@ -1,6 +1,6 @@
 ### ILS Project Directory
 - [*ILS Project Codes*](https://github.com/Abisade/Intelligent-Lighting-System-Project/tree/main/ILS%20Project%20Codes)
-- [*URL of Freeboard Dashboard*](https://github.com/Abisade/Intelligent-Lighting-System-Project/tree/main/ILS%20Project%20Codes)
+- [*URL of Freeboard Dashboard*](https://freeboard.io/board/oE8qG-)
 - [*Screenshot of Freeboard Dashboard*](https://github.com/Abisade/Intelligent-Lighting-System-Project/tree/main/ILS%20Project%20Codes)
 - [*Video of Freeboard Dashboard*](https://github.com/Abisade/Intelligent-Lighting-System-Project/tree/main/ILS%20Project%20Codes)
 
