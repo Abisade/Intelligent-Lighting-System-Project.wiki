@@ -16,7 +16,7 @@ Eventually, the scrutiny of HILS will be conducted and conclusions drawn from th
 | Sn | Name of Sensors/Actuators | Quantity | Function|
 | --- | --- | --- | --- |
 | 1 | Push Button | 1 | Switch that consists of an electric mechanism to turn something ON or OFF |
-| 2 | RTC | 1 | xxxxxxxxxxxx |
+| 2 | RTC | 1 | An integrated circuit that keeps track of time |
 | 3 | LDR | 1 | Has a (variable) resistance that changes with the light intensity that falls upon it |
 | 4 | PIR | 1 | Electronic sensor that measures infrared (IR) light radiating from objects in its field of view |
 | 5 | Relay | 1 | Electromechanical device that can be used to make or break an electrical connection |
