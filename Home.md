@@ -20,7 +20,7 @@ Eventually, the scrutiny of HILS will be conducted and conclusions drawn from th
 | 3 | LDR | 1 | Has a (variable) resistance that changes with the light intensity that falls upon it |
 | 4 | PIR | 1 | Electronic sensor that measures infrared (IR) light radiating from objects in its field of view |
 | 5 | Relay | 1 | Electromechanical device that can be used to make or break an electrical connection |
-| 6 | LED | 1 | lights show different colors depending on the input values of three pins |
+| 6 | LED | 1 | Light show different colors depending on the input values of three pins |
 
 ### Team Members
 - Abisade Folarin
