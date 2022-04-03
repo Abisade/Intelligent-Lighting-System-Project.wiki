@@ -2,7 +2,7 @@
 - [*ILS Project Codes*](https://github.com/Abisade/Intelligent-Lighting-System-Project/tree/main/ILS%20Project%20Directory/Project%20Codes)
 - [*URL of Freeboard Dashboard*](https://freeboard.io/board/oE8qG-)
 - [*Screenshot of Freeboard Dashboard*](https://github.com/Abisade/Intelligent-Lighting-System-Project/tree/main/ILS%20Project%20Directory/Freeboard%20Screenshot)
-- [*Video of Freeboard Dashboard*](https://github.com/Abisade/Intelligent-Lighting-System-Project/tree/main/ILS%20Project%20Directory/Freeboard%20Video)
+- [*Video of Freeboard Dashboard*](https://drive.google.com/file/d/1CckPnsQkkMFQK_2CTPUPZiqaDu6apgpj/view?usp=sharing)
 
 ### Communication Architecture
 
