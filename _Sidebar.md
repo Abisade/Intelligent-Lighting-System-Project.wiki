@@ -6,6 +6,8 @@
 
 * [ICPS Flowchart](https://github.com/Abisade/Intelligent-Lightning-System-Project/wiki/ICPS-Flowchart)
 
-* [ICPS Flowchart rev2](https://github.com/Abisade/Intelligent-Lighting-System-Project/wiki/ICPS-Flowchart-V2)
+* [ICPS Flowchart V2](https://github.com/Abisade/Intelligent-Lighting-System-Project/wiki/ICPS-Flowchart-V2)
+
+* [ICPS Flowchart V3](XXXXXXXX)
 
 * [Communication Architecture](https://github.com/Abisade/Intelligent-Lighting-System-Project/wiki/ILS-Communication-Architecture)
