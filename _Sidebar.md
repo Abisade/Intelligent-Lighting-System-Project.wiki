@@ -4,7 +4,7 @@
 
 **Project Methodology and Flowchart**
 
-* [ICPS Flowchart](https://github.com/Abisade/Intelligent-Lightning-System-Project/wiki/ICPS-Flowchart)
+* [ICPS Flowchart V1](https://github.com/Abisade/Intelligent-Lightning-System-Project/wiki/ICPS-Flowchart)
 
 * [ICPS Flowchart V2](https://github.com/Abisade/Intelligent-Lighting-System-Project/wiki/ICPS-Flowchart-V2)
 
