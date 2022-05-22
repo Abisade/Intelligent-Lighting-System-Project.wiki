@@ -16,5 +16,5 @@
 
 * [Communication Architecture V2](https://github.com/Abisade/Intelligent-Lighting-System-Project/wiki/Communication-Architecture-V2)
 
-* [Smart Contract Documentation](xxxxxxxxxxxxxx)
+* [Smart Contract Documentation](https://github.com/Abisade/Intelligent-Lighting-System-Project/wiki/Smart-Contract-Documentation)
 
