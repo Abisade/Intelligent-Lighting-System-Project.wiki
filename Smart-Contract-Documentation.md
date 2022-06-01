@@ -2,4 +2,4 @@
 - [*Smart Contract Project Report*](xxxxxxxxxxxxx)
 
 ### Smart Contract Solidity Code
-- [*Smart Contract Solidity Code*](xxxxxxxxxxxxxxxxx)
+- [*Smart Contract Solidity Code*](https://github.com/Abisade/Intelligent-Lighting-System-Project/blob/main/Final%20-%20ILS%20Project%20Directory/Project%20Codes/ILS_Solidity_Code.sol)
